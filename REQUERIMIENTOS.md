@@ -1,6 +1,6 @@
-# Requerimientos Funcionales 
+# Requerimientos Funcionales. 
 
 
 
 
-# Requerimientos no Funcionales 
+# Requerimientos No Funcionales.
