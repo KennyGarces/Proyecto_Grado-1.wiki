@@ -35,24 +35,24 @@ Escritura de un número como respuesta.
 # Requerimientos No Funcionales.
 
 **2.1 Usabilidad**
-*RNF-01: La interfaz debe ser intuitiva y fácil de navegar tanto para estudiantes como docentes.
-*RNF-02: La aplicación debe proporcionar una experiencia atractiva con elementos visuales de gamificación.
+* *RNF-01: La interfaz debe ser intuitiva y fácil de navegar tanto para estudiantes como docentes.
+* *RNF-02: La aplicación debe proporcionar una experiencia atractiva con elementos visuales de gamificación.
 
 **2.2. Rendimiento**
-*RNF-03: La respuesta del sistema a cualquier acción del usuario no debe superar los 2 segundos.
-*RNF-04: El sistema debe soportar múltiples usuarios concurrentes sin degradación del rendimiento.
+* *RNF-03: La respuesta del sistema a cualquier acción del usuario no debe superar los 2 segundos.
+* *RNF-04: El sistema debe soportar múltiples usuarios concurrentes sin degradación del rendimiento.
 
 **2.3. Seguridad**
-*RNF-05: Los datos de los usuarios deben almacenarse de manera segura.
-*RNF-06: Solo los administradores deben poder modificar o eliminar usuarios.
-*RNF-07: Se debe implementar autenticación segura (ejemplo: JWT o OAuth).
+* *RNF-05: Los datos de los usuarios deben almacenarse de manera segura.
+* *RNF-06: Solo los administradores deben poder modificar o eliminar usuarios.
+* *RNF-07: Se debe implementar autenticación segura (ejemplo: JWT o OAuth).
 
 **2.4. Escalabilidad y Disponibilidad**
-*RNF-08: La aplicación debe ser escalable para admitir un número creciente de estudiantes.
-*RNF-09: El sistema debe estar disponible al menos el 99% del tiempo.
+* *RNF-08: La aplicación debe ser escalable para admitir un número creciente de estudiantes.
+* *RNF-09: El sistema debe estar disponible al menos el 99% del tiempo.
 
 **2.5. Compatibilidad y Accesibilidad**
-*RNF-10: La app debe ser compatible con navegadores modernos (Chrome, Firefox, Edge).
+* *RNF-10: La app debe ser compatible con navegadores modernos (Chrome, Firefox, Edge).
 
 
 
