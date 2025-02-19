@@ -1,4 +1,3 @@
-### LogiX
 
 **Estrategia basada en gamificación para el desarrollo del pensamiento computacional como habilidad del siglo XXI enfocada en estudiantes universitarios**
 
