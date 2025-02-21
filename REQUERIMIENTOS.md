@@ -25,10 +25,10 @@ Escritura de un número como respuesta.
 
 **1.4 Seguimiento y estadísticas**
 * RF15: El estudiante debe poder visualizar su progreso (XP, puntos, insignias, nivel).
-* RF16: El administrador debe poder ver estadísticas generales de los estudiantes.
+* RF16: El docente debe poder ver estadísticas generales de los estudiantes.
 
 **1.5 Notificaciones y feedback**
-* RF17: El sistema debe enviar notificaciones a los estudiantes cuando suban de nivel o ganen una insignia.
+* RF17: El sistema debe enviar notificaciones a los estudiantes cuando suban de nivel o ganen una insignia (Pop Up).
 * RF18: Los estudiantes deben recibir retroalimentación sobre sus respuestas en los retos.
 
 
@@ -39,7 +39,7 @@ Escritura de un número como respuesta.
 * *RNF-02: La aplicación debe proporcionar una experiencia atractiva con elementos visuales de gamificación.
 
 **2.2. Rendimiento**
-* *RNF-03: La respuesta del sistema a cualquier acción del usuario no debe superar los 2 segundos.
+* *RNF-03: La respuesta del sistema a cualquier acción del usuario no debe superar los 5 segundos.
 * *RNF-04: El sistema debe soportar múltiples usuarios concurrentes sin degradación del rendimiento.
 
 **2.3. Seguridad**
@@ -47,13 +47,15 @@ Escritura de un número como respuesta.
 * *RNF-06: Solo los administradores deben poder modificar o eliminar usuarios.
 * *RNF-07: Se debe implementar autenticación segura (ejemplo: JWT o OAuth).
 
-**2.4. Escalabilidad y Disponibilidad**
-* *RNF-08: La aplicación debe ser escalable para admitir un número creciente de estudiantes.
-* *RNF-09: El sistema debe estar disponible al menos el 99% del tiempo.
+**2.4. Disponibilidad**
+* *RNF-08: El sistema debe estar disponible al menos el 99% del tiempo.
 
 **2.5. Compatibilidad y Accesibilidad**
 * *RNF-10: La app debe ser compatible con navegadores modernos (Chrome, Firefox, Edge).
 
 
+
+ELIMINADO: 
+* *RNF-08: La aplicación debe ser escalable para admitir un número creciente de estudiantes.`
 
 
