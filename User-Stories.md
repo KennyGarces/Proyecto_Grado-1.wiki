@@ -1,7 +1,7 @@
 **Gestión de usuarios**
-* [HU001](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/HU001)- Como estudiante, quiero registrarme e iniciar sesión en el sistema, para acceder a los retos y seguir mi progreso. 
+* [HU001](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/HU001) - Como estudiante, quiero registrarme e iniciar sesión en el sistema, para acceder a los retos y seguir mi progreso. 
 
-* [HU002](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/HU002)- Como docente, quiero registrarme e iniciar sesión en el sistema, para gestionar grupos y monitorear el rendimiento de los estudiantes. 
+* [HU002](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/HU002) - Como docente, quiero registrarme e iniciar sesión en el sistema, para gestionar grupos y monitorear el rendimiento de los estudiantes. 
 
 * Como estudiante, quiero actualizar mi perfil (nombre, foto de perfil, etc.), para personalizar mi cuenta. 
 Criterios de aceptación: El sistema debe permitir modificar nombre y foto de perfil. Las actualizaciones deben guardarse correctamente y mostrarse al usuario. (HAIBER)
