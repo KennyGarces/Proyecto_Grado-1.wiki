@@ -1,5 +1,5 @@
 **Gestión de usuarios**
-* Como estudiante, quiero registrarme e iniciar sesión en el sistema, para acceder a los retos y seguir mi progreso. 
+* [HU001](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/HU001)- Como estudiante, quiero registrarme e iniciar sesión en el sistema, para acceder a los retos y seguir mi progreso. 
 Criterios de aceptación: El sistema debe permitir registrar nuevos estudiantes. 
 El inicio de sesión debe validar credenciales correctamente. 
 El estudiante debe recibir una confirmación tras el registro y el inicio de sesión exitoso. (TODOS)
