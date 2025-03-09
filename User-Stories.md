@@ -7,11 +7,11 @@
 Criterios de aceptación: El sistema debe permitir modificar nombre y foto de perfil. Las actualizaciones deben guardarse correctamente y mostrarse al usuario. (HAIBER)
 
 **Gamificación**
-* Como estudiante, quiero ganar experiencia (XP) al completar retos, para avanzar de nivel y mejorar mis habilidades. 
+* [HU004](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/HU004) Como estudiante, quiero ganar experiencia (XP) al completar retos, para avanzar de nivel y mejorar mis habilidades. 
 Criterios de aceptación: Al completar un reto, el sistema debe sumar automáticamente XP al perfil del estudiante. 
 El estudiante debe recibir una notificación indicando la cantidad de XP ganada. (KENNY)
 
-* Como estudiante, quiero alcanzar nuevos niveles al acumular XP, para desbloquear logros y mantenerme motivado. 
+* [HU005](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/HU005) Como estudiante, quiero alcanzar nuevos niveles al acumular XP, para desbloquear logros y mantenerme motivado. 
 Criterios de aceptación: El sistema debe cambiar el nivel del estudiante al alcanzar ciertos umbrales de XP. 
 El estudiante debe recibir una notificación al subir de nivel. (KAMILA)
 
