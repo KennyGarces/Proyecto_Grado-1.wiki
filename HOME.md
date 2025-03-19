@@ -10,8 +10,8 @@
 # Documentación
 |Evidencias a encontrar|
 |---|
-|[Requisitos funcionales](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/REQUERIMIENTOS#requerimientos-funcionales)|
-|[Requisitos no funcionales](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/REQUERIMIENTOS#requerimientos-no-funcionales)|
+|[Requerimientos funcionales](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/REQUERIMIENTOS#requerimientos-funcionales)|
+|[Requerimientos no funcionales](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/REQUERIMIENTOS#requerimientos-no-funcionales)|
 |[Historias de usuario](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/USER-STORIES)|
 
 
