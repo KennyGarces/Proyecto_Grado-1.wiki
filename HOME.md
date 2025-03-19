@@ -1,1 +1,18 @@
-Welcome to the Proyecto_Grado-1 wiki!
+### Welcome to the Proyecto_Grado-1 wiki!
+
+# Equipo de trabajo
+|Integrante|Correo|
+|---|---|
+|Kenny Alejandro Garcés Cabrera||
+|Haiber Montaña Torres||
+|Kamila Andrea Pineda Pacheco||
+
+# Documentación
+|Evidencias a encontrar|
+|---|
+|[Requisitos funcionales](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/REQUERIMIENTOS#requerimientos-funcionales)|
+|[Requisitos no funcionales](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/REQUERIMIENTOS#requerimientos-no-funcionales)|
+|[Historias de usuario](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/USER-STORIES)|
+
+
+
