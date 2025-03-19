@@ -10,6 +10,7 @@
 # Documentación
 |Evidencias a encontrar|
 |---|
+|[Resumen del proyecto](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/LogiX)|
 |[Requerimientos funcionales](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/REQUERIMIENTOS#requerimientos-funcionales)|
 |[Requerimientos no funcionales](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/REQUERIMIENTOS#requerimientos-no-funcionales)|
 |[Historias de usuario](https://github.com/KennyGarces/Proyecto_Grado-1/wiki/USER-STORIES)|
