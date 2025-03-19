@@ -5,7 +5,7 @@
 |---|---|
 |Kenny Alejandro Garcés Cabrera||
 |Haiber Montaña Torres||
-|Kamila Andrea Pineda Pacheco||
+|Kamila Andrea Pineda Pacheco|kamila.pinedap@unac.edu.co|
 
 # Documentación
 |Evidencias a encontrar|
