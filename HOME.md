@@ -3,7 +3,7 @@
 # Equipo de trabajo
 |Integrante|Correo|
 |---|---|
-|Kenny Alejandro Garcés Cabrera||
+|Kenny Alejandro Garcés Cabrera|kenny.garces@unac.edu.co|
 |Haiber Montaña Torres||
 |Kamila Andrea Pineda Pacheco|kamila.pinedap@unac.edu.co|
 
