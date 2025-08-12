@@ -4,8 +4,9 @@
 |Integrante|Correo|
 |---|---|
 |Kenny Alejandro Garcés Cabrera|kenny.garces@unac.edu.co|
-|Haiber Montaña Torres||
+|Haiber Montaña Torres|haiber.montanat@unac.edu.co|
 |Kamila Andrea Pineda Pacheco|kamila.pinedap@unac.edu.co|
+|Camilo Andrés Sanchez Blanco|camilo.sanchezb@unac.edu.co|
 
 # Documentación
 |Evidencias a encontrar|
