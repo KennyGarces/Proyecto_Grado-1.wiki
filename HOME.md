@@ -1,4 +1,4 @@
-### Welcome to the Proyecto_Grado-1 wiki!
+### Welcome to the Proyecto_Grado wiki!
 
 # Equipo de trabajo
 |Integrante|Correo|
